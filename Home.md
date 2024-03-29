@@ -20,7 +20,7 @@
 `control+c`: stop an ongoing program and quit(interrupt a process)
 
 ## Others
-`.`:current dir
+`.`:current dir<br>
 `..`:parent dir
 ## Other ShortCuts
 Command + Shift + Period (.)--to show the hidden files
