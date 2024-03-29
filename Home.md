@@ -5,6 +5,8 @@ Welcome to the Terminal-Git-Study wiki!<br>
 `ls`: show the files underneath
 > `ls -a`: show all, even the hidden
 
+`touch`&`madir`: touch主要用于创建空文件或者修改文件时间戳，而mkdir用于创建目录 
+
 `git init`<br>
 `git add` path another/path<br>
 `git commit -m `"Commit message"` -m `"further description"<br>
