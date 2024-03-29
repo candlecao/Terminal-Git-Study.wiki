@@ -1,4 +1,4 @@
-#Welcome to the Terminal-Git-Study wiki!<br>
+# Welcome to the Terminal-Git-Study wiki!<br>
 `cd`: change directory<br>
 > `cd ..`: to the parent directory
 
@@ -24,4 +24,4 @@
 `..`:parent dir; a link to the parent dir
 ## Other ShortCuts
 Command + Shift + Period (.)--to show the hidden files
-#How to turn a dir into a git dir?
+# How to turn a dir into a git dir?
