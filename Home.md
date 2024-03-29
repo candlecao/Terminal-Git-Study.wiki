@@ -1,5 +1,5 @@
 Welcome to the Terminal-Git-Study wiki!<br>
-`cd`: change directory
+`cd`: change directory<br>
 `git init`<br>
 `git add` path another/path<br>
 `git commit -m `"Commit message"` -m `"further description"<br>
