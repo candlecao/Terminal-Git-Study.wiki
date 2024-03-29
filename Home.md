@@ -21,6 +21,6 @@
 
 ## Others
 `.`:current dir<br>
-`..`:parent dir
+`..`:parent dir; a link to the parent dir
 ## Other ShortCuts
 Command + Shift + Period (.)--to show the hidden files
