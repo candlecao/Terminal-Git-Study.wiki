@@ -1,4 +1,4 @@
-Welcome to the Terminal-Git-Study wiki!<br>
+#Welcome to the Terminal-Git-Study wiki!<br>
 `cd`: change directory<br>
 > `cd ..`: to the parent directory
 
@@ -19,5 +19,8 @@ Welcome to the Terminal-Git-Study wiki!<br>
 
 `control+c`: stop an ongoing program and quit(interrupt a process)
 
+## Others
+`.`:current dir
+`..`:parent dir
 ## Other ShortCuts
 Command + Shift + Period (.)--to show the hidden files
