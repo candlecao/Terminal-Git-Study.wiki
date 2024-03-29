@@ -1,7 +1,7 @@
 Welcome to the Terminal-Git-Study wiki!
-git init
-git add path another/path
-git commit -m "Commit message" -m "further description"
+`git init`
+`git add` path another/path
+`git commit -m `"Commit message"` -m `"further description"
 git push
 git pull
 git branch
