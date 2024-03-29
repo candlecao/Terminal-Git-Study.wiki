@@ -9,4 +9,4 @@ Welcome to the Terminal-Git-Study wiki!<br>
 `git checkout `branch-name<br>
 `git checkout -b `branch-name = `git branch `branch-name; `git checkout `branch-name<br>
 
-`control+c`:stop an ongoing program and quit
+`control+c`:stop an ongoing program and quit(interrupt a process)
