@@ -2,6 +2,9 @@ Welcome to the Terminal-Git-Study wiki!<br>
 `cd`: change directory<br>
 > `cd ..`: to the parent directory
 
+`ls`: show the files underneath
+> `ls -a`: show all, even the hidden
+
 `git init`<br>
 `git add` path another/path<br>
 `git commit -m `"Commit message"` -m `"further description"<br>
@@ -15,4 +18,4 @@ Welcome to the Terminal-Git-Study wiki!<br>
 `control+c`: stop an ongoing program and quit(interrupt a process)
 
 ## Other ShortCuts
-Command + Shift + Period (.)
+Command + Shift + Period (.)--to show the hidden files
