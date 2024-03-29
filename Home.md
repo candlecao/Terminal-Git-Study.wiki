@@ -1,5 +1,6 @@
 Welcome to the Terminal-Git-Study wiki!<br>
 `cd`: change directory<br>
+> `cd ..`: to the parent directory
 `git init`<br>
 `git add` path another/path<br>
 `git commit -m `"Commit message"` -m `"further description"<br>
