@@ -9,7 +9,7 @@
 
 `git init`: to initialize the current dir as a git repository git init命令用于将当前目录初始化为一个新的Git仓库。执行这个命令后，Git会在当前目录中创建一个名为.git的子目录，这个子目录包含了初始化仓库所需的所有元数据。初始化后的目录称为Git仓库的工作目录，您可以在其中开始跟踪文件的变更、提交更新等<br>
 `git add` path(or file) another_path(or another file)
-> **stage** the changes on the files in the corresponding path(s)
+> **stage** the changes in the dir/in the corresponding path(s)
 
 `git commit -m `"Commit message"` -m `"further description"<br>
 `git push`<br>
