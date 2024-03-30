@@ -7,7 +7,7 @@
 
 `touch`&`madir`: touch主要用于创建空文件或者修改文件时间戳，而mkdir用于创建目录 
 
-`git init`: to initialize a ...<br>
+`git init`: to initialize the current dir as a git repository git init命令用于将当前目录初始化为一个新的Git仓库。执行这个命令后，Git会在当前目录中创建一个名为.git的子目录，这个子目录包含了初始化仓库所需的所有元数据。初始化后的目录称为Git仓库的工作目录，您可以在其中开始跟踪文件的变更、提交更新等<br>
 `git add` path another/path<br>
 `git commit -m `"Commit message"` -m `"further description"<br>
 `git push`<br>
@@ -27,3 +27,4 @@ Command + Shift + Period (.)--to show the hidden files
 # How to turn a dir into a git dir?
 1. `git status`
 to check if some dir is git repository
+2. 
