@@ -18,8 +18,9 @@
 `git push`: for git hub<br>
 `git pull`: for git hub<br>
 `git branch`
-> 1. primarily, it prompts: * main. Just tell us the current branch like where we r<br>
-> 2. recall: `git init` created the 1st branch<br>
+> 1. it lists all the branches i have<br>
+> 2. primarily, it prompts: * main. Just tell us the current branch like where we r<br>
+> 3. recall: `git init` created the 1st branch<br>
 
 `git branch `branch-name<br>
 `git checkout `branch-name<br>
