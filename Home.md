@@ -22,8 +22,9 @@
 `control+c`: stop an ongoing program and quit(interrupt a process)
 
 ## Others
-`.`:current dir<br>
-`..`:parent dir; a link to the parent dir
+`.`: current dir<br>
+`..`: parent dir; a link to the parent dir
+`:wq`: when u enter a "vi" and u want to quit
 ## Other ShortCuts
 Command + Shift + Period (.)--to show the hidden files
 # How to turn a dir into a git dir?
