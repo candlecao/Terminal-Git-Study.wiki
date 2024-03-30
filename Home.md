@@ -7,7 +7,7 @@
 
 `touch`&`madir`: touch主要用于创建空文件或者修改文件时间戳，而mkdir用于创建目录 
 
-`git init`<br>
+`git init`: to initialize a ...<br>
 `git add` path another/path<br>
 `git commit -m `"Commit message"` -m `"further description"<br>
 `git push`<br>
@@ -26,3 +26,4 @@
 Command + Shift + Period (.)--to show the hidden files
 # How to turn a dir into a git dir?
 1. `git status`
+to check if some dir is git repository
