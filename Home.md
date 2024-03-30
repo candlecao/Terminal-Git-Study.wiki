@@ -23,7 +23,7 @@
 
 ## Others
 `.`: current dir<br>
-`..`: parent dir; a link to the parent dir
+`..`: parent dir; a link to the parent dir<br>
 `:wq`: when u enter a "vi" and u want to quit
 ## Other ShortCuts
 Command + Shift + Period (.)--to show the hidden files
