@@ -19,6 +19,7 @@
 `git pull`: for git hub<br>
 `git branch`
 > primarily, it prompts: * main<br>
+
 `git branch `branch-name<br>
 `git checkout `branch-name<br>
 `git checkout -b `branch-name = `git branch `branch-name; `git checkout `branch-name<br>
