@@ -13,8 +13,8 @@
 
 `git commit -m `"Commit message"` -m `"further description"<br>
 `git log`<br>
-`git push`<br>
-`git pull`<br>
+`git push`: for git hub<br>
+`git pull`: for git hub<br>
 `git branch`<br>
 `git branch `branch-name<br>
 `git checkout `branch-name<br>
