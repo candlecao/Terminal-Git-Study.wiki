@@ -18,7 +18,7 @@
 `git push`: for git hub<br>
 `git pull`: for git hub<br>
 `git branch`
-> primarily, it prompts: * main<br>
+> primarily, it prompts: * main. Just tell us the current branch like where we r<br>
 
 `git branch `branch-name<br>
 `git checkout `branch-name<br>
