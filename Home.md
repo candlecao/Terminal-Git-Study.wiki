@@ -12,6 +12,7 @@
 > **stage** the changes in the dir/in the corresponding path(s)
 
 `git commit -m `"Commit message"` -m `"further description"<br>
+`git log`<br>
 `git push`<br>
 `git pull`<br>
 `git branch`<br>
