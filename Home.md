@@ -40,4 +40,4 @@ Command + Shift + Period (.)--to show the hidden files
 # How to turn a dir into a git dir?
 1. `git status`
 to check if some dir is git repository
-2. 
+2. `git init`(see above)
