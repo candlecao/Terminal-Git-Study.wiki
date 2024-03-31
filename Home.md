@@ -23,11 +23,11 @@
 >> * means i am currently on the main branch
 > 3. recall: `git init` created the 1st branch<br>
 
-`git branch `branch-name<br>
-`git checkout `branch-name<br>
-`git checkout -b `branch-name = `git branch `branch-name; `git checkout `branch-name<br>
+`git branch`branch-name<br>
+`git checkout`branch-name<br>
+`git checkout -b`branch-name = `git branch `branch-name; `git checkout `branch-name<br>
 `git diff`: compare the current branch and the last(?)<br>
-`git merge`:...
+`git merge`branch-name<br> 
 
 `control+c`: stop an ongoing program and quit(interrupt a process)
 
