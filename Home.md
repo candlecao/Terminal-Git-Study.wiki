@@ -26,7 +26,8 @@
 `git branch `branch-name<br>
 `git checkout `branch-name<br>
 `git checkout -b `branch-name = `git branch `branch-name; `git checkout `branch-name<br>
-`git diff`: compare the current branch and the last(?)
+`git diff`: compare the current branch and the last(?)<br>
+`git merge`:...
 
 `control+c`: stop an ongoing program and quit(interrupt a process)
 
