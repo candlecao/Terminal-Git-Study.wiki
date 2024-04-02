@@ -27,7 +27,8 @@
 `git checkout`branch-name<br>
 `git checkout -b`branch-name = `git branch `branch-name; `git checkout `branch-name<br>
 `git diff`: compare the current branch/commit and the last...
-> If you just run git diff, it will highlight all the current changes that are untracked. But you can also run things like git some-branch another-branch or git commit-id another-commit-idto compare the differences between different branches/commits/etc<br>
+> If you just run git diff, it will highlight all the current changes that are untracked. But you can also run things like git some-branch another-branch or git commit-id another-commit-idto compare the differences between different branches/commits/etc
+
 `git merge`branch-name<br> 
 
 `control+c`: stop an ongoing program and quit(interrupt a process)
