@@ -14,6 +14,7 @@
 > **stage** the changes in the dir/in the corresponding path(s)
 
 `git commit -m `"Commit message"` -m `"further description"<br>
+`git clone`
 `git log`<br>
 `git push`: for git hub<br>
 `git pull`: for git hub<br>
