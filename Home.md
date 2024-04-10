@@ -19,7 +19,7 @@
 `git log`<br>
 `git push`: for git hub<br>
 `git pull`: for git hub<br>
-`git reset --hard`
+`git reset --hard`<br>
 `git branch`
 > 1. it lists all the branches i have<br>
 > 2. primarily, it prompts: * main. Just tell us the current branch like where we r<br>
