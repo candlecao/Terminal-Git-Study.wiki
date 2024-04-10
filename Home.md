@@ -14,7 +14,7 @@
 > **stage** the changes in the dir/in the corresponding path(s)
 
 `git commit -m `"Commit message"` -m `"further description"<br>
-`git clone`
+`git clone`urlOfTheFork: down the online fork to local dir<br> 
 `git log`<br>
 `git push`: for git hub<br>
 `git pull`: for git hub<br>
