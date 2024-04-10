@@ -14,10 +14,12 @@
 > **stage** the changes in the dir/in the corresponding path(s)
 
 `git commit -m `"Commit message"` -m `"further description"<br>
-`git clone`urlOfTheFork: down the online fork to local dir<br> 
+`git clone`urlOfTheFork: down the online fork to local dir<br>
+`git fetch`: make sure my local copy is updated with my fork on git hub 
 `git log`<br>
 `git push`: for git hub<br>
 `git pull`: for git hub<br>
+`git reset --hard`
 `git branch`
 > 1. it lists all the branches i have<br>
 > 2. primarily, it prompts: * main. Just tell us the current branch like where we r<br>
