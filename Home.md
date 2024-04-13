@@ -47,3 +47,10 @@ Command + Shift + Period (.)--to show the hidden files
 1. `git status`
 to check if some dir is git repository
 2. `git init`(see above)
+
+***
+As to SSH:
+Please in dir:/Users/caojunjun/.ssh
+.ssh is a hidden folder, in which there r my private_key--id_rsa and public_key--id_rsa.pub.
+U can run `cat` private Or public key to show them
+Never share others with your private key
