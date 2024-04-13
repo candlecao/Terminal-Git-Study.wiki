@@ -49,8 +49,8 @@ to check if some dir is git repository
 2. `git init`(see above)
 
 ***
-As to SSH:
-Please in dir:/Users/caojunjun/.ssh
-.ssh is a hidden folder, in which there r my private_key--id_rsa and public_key--id_rsa.pub.
-U can run `cat` private Or public key to show them
-Never share others with your private key
+As to SSH:<br>
+Please in dir:/Users/caojunjun/.ssh<br>
+.ssh is a hidden folder, in which there r my private_key--id_rsa and public_key--id_rsa.pub<br>
+U can run `cat` private Or public key to show them<br>
+Never share others with your private key<br>
