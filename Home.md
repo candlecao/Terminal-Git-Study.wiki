@@ -1,4 +1,4 @@
-# Welcome to the Terminal-Git-Study wiki!<br>
+# Welcome to the Terminal-Git-Study wiki!(GitHub Study/Learn)<br>
 `cat`: short for concatenate<br>
 `cd`: change directory<br>
 > `cd ..`: to the parent directory
