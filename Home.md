@@ -21,9 +21,8 @@
 `git fetch`: make sure my local copy is updated with my fork on git hub 
 `git log`<br>
 `git push`: for git hub<br>
-> `git push -u origin
+> `git push -u origin`NameOfTheBranch
 
-`NameOfTheBranch
 `git pull`: for git hub<br>
 `git reset --hard`<br>
 `git branch`
