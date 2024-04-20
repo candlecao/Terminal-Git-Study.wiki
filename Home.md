@@ -14,11 +14,13 @@
 > `git add .`: tell Git to take the current state of all the files in the current directory (and any subdirectories) and prepare to record that state in your next commit<br>
 > **stage** the changes in the dir/in the corresponding path(s)
 
-`git commit -m `"Commit message"` -m `"further description"<br>
+`git commit -m`"Commit message"` -m `"further description"<br>
 `git clone`urlOfTheFork: down the online fork to local dir<br>
+> u can also clone from SSH 
 `git fetch`: make sure my local copy is updated with my fork on git hub 
 `git log`<br>
 `git push`: for git hub<br>
+> `git push -u origin`NameOfTheBranch
 `git pull`: for git hub<br>
 `git reset --hard`<br>
 `git branch`
