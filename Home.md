@@ -23,7 +23,9 @@
 `git push`: for git hub<br>
 > `git push -u origin`NameOfTheBranch
 >> 1. then, the push request is synchronized with your online fork(after updating)！
->> 2. then, click on the green Compare & pull request button
+>> 2. then, click on the green "Compare & pull request" button
+>> 3. ...green "Creat pull request" button
+
 `git pull`: for git hub<br>
 `git reset --hard`<br>
 `git branch`
