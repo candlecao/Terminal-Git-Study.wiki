@@ -16,7 +16,8 @@
 
 `git commit -m`"Commit message"` -m `"further description"<br>
 `git clone`urlOfTheFork: down the online fork to local dir<br>
-> u can also clone from SSH 
+> u can also clone from SSH
+
 `git fetch`: make sure my local copy is updated with my fork on git hub 
 `git log`<br>
 `git push`: for git hub<br>
