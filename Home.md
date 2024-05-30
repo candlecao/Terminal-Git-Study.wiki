@@ -41,6 +41,7 @@
 > If you just run git diff, it will highlight all the current changes that are untracked. But you can also run things like git some-branch another-branch or git commit-id another-commit-idto compare the differences between different branches/commits/etc.
 
 `git merge`branch-name<br> 
+`pip show`the_name_of_a_package: check a package if it is installed 
 
 `control+c`: stop an ongoing program and quit(interrupt a process)
 
