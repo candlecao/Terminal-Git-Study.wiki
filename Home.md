@@ -45,7 +45,9 @@
 `git merge`branch-name<br> 
 `pip show`the_name_of_a_package: check a package if it is installed 
 
-`control+c`: stop an ongoing program and quit(interrupt a process)
+How to quit an ongoing/internal status and return to the interactive status?<br>
+(1)`control+c`: stop an ongoing program and quit(interrupt a process)<br>
+(2)press `:` and input `q`<br>
 
 ## Others
 `.`: current dir<br>
