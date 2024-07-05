@@ -6,6 +6,8 @@
 `ls`: show the files underneath
 > `ls -a`: show all, even the hidden
 
+`man` <a command of bash>: introduce the use of that command
+
 `open -t`nameOfFile&suffix："-t" means to open with a default text editor<br>
 `touch`&`madir`: touch主要用于创建空文件或者修改文件时间戳，而mkdir用于创建目录 
 
@@ -38,7 +40,7 @@
 `git checkout`branch-name<br>
 `git checkout -b`branch-name = `git branch `branch-name; `git checkout `branch-name<br>
 `git diff`: compare the current branch/commit and the last...
-> If you just run git diff, it will highlight all the current changes that are untracked. But you can also run things like git some-branch another-branch or git commit-id another-commit-idto compare the differences between different branches/commits/etc.
+> If you just run git diff, it will highlight all the current changes that are untracked. But you can also run things like git some-branch another-branch or git commit-id another-commit-id to compare the differences between different branches/commits/etc.
 
 `git merge`branch-name<br> 
 `pip show`the_name_of_a_package: check a package if it is installed 
