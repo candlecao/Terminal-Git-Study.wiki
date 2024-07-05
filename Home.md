@@ -55,11 +55,13 @@ How to quit an ongoing/internal status and return to the interactive status?<br>
 `:wq`: when u enter a "vi" and u want to quit
 ## Other ShortCuts
 Command + Shift + Period (.)--to show the hidden files
-# How to turn a dir into a git dir?
+## How to turn a dir into a git dir?
 1. `git status`
 to check if some dir is git repository
 2. `git init`(see above)
-
+## How to turn off a git dir(disassociate a dir from the corresponding GitHub repository)?
+1. `cd` to the target dir
+2. execute `rm -rf .git` to remove the hidden .git directory and all of its contents
 ***
 As to SSH:<br>
 Please in dir:/Users/caojunjun/.ssh<br>
